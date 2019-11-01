@@ -1,13 +1,13 @@
  # axios GET API:
 1. 在网页第一次打开时
 
-      调用 ` get('/TimelineItems')`，无参数。服务器返回初始的 $N$ 条数据. 可以选择 $N$ 为$10$.
+      调用 ` get('/InitialTimelineItems')`，无参数。服务器返回初始的 $N$ 条数据. 可以选择 $N$ 为$10$.
 
       <u>另一种做法</u>可能是服务器接受一个参数，由前端决定应该返回多少条初始数据.
 
    ```javascript
    axios
-     .get('http://127.0.0.1:8081/TimelineItems',{
+     .get('http://127.0.0.1:8081/InitialTimelineItems',{
      params: {
        count: 10
      }
