@@ -26,8 +26,9 @@
      axios
        .get('http://127.0.0.1:8081/TimelineItems',{
        params: {
-         type: 0
-         id: 24
+         type: 0,
+         id: 24,
+         count: -1
        }
      })
    ```
