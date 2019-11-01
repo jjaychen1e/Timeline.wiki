@@ -5,14 +5,14 @@
 
       <u>另一种做法</u>可能是服务器接受一个参数，由前端决定应该返回多少条初始数据.
 
-  ```javascript
-  axios
-    .get('http://127.0.0.1:8081/TimelineItems',{
-    params: {
-      count: 10
-    }
-  })
-  ```
+   ```javascript
+   axios
+     .get('http://127.0.0.1:8081/TimelineItems',{
+     params: {
+       count: 10
+     }
+   })
+   ```
 
   <u>Which one is better?</u>
 
