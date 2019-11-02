@@ -1,4 +1,4 @@
-# Bug list
+# Known issues list
 
 ## GET 数据返回问题
 
