@@ -64,3 +64,8 @@
    
    <u>Which one is better?</u>
 
+4. 在上传新的Item时：
+
+   采用POST请求，传递参数为：`userName`, `title`, `text`, `file`
+
+   请求URL为：`http://127.0.0.1:8081/uploadItem`
